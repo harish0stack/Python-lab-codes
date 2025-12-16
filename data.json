@@ -1,0 +1,32 @@
+[
+    {
+        "id":1,
+        "name":"Alice",
+        "age":30,
+        "city":"new york"
+
+    }, 
+
+    {
+        "id":2,
+        "name":"Bob",
+        "age":"25",
+        "city":"mumbai"
+
+    },
+
+    {
+        "id":3,
+        "name":"harsh",
+        "age":"30",
+        "city":"jaipur"
+
+    },
+    {
+        "id":4,
+        "name":"ajit",
+        "age":"20",
+        "city":"vadodra"
+    }
+
+]
